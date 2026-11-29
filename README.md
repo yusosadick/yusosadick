@@ -101,11 +101,11 @@
 </p>
 
 <!-- YOUTUBE-VIDEO-LIST:START -->
-- [Pine-green burger restaurant website template — React + Tailwind &lpar;Olive &amp; Ash&rpar;](https://www.youtube.com/watch?v=O3bWZ5QhqQs)
-- [Pine-green burger restaurant website template — React + Tailwind &lpar;Olive &amp; Ash&rpar;](https://www.youtube.com/shorts/VPf0kk3RjG0)
-- [Online ramen ordering website template — React + Tailwind &lpar;Noodle Ko&rpar;](https://www.youtube.com/watch?v=TOrZMx-UAYs)
-- [Online ramen ordering website template — React + Tailwind &lpar;Noodle Ko&rpar;](https://www.youtube.com/shorts/xzVKyf-dTAg)
-- [Bold burger restaurant website template — React + Tailwind &lpar;Molten Bros.&rpar;](https://www.youtube.com/watch?v=4EYLDOR-4f4)<!-- YOUTUBE-VIDEO-LIST:END -->
+- [Luxury yacht charter website template — React + Tailwind &lpar;Aqua Yacht&rpar;](https://www.youtube.com/shorts/rd67v_Mn1TI)
+- [Bold burger joint website template — React + Tailwind &lpar;Ember &amp; Salt&rpar;](https://www.youtube.com/shorts/eUd8yV3q4Jg)
+- [Playful coffee shop website template — React + Tailwind &lpar;Bean &amp; Bloom&rpar;](https://www.youtube.com/shorts/FCqNinmFQt4)
+- [Doctor clinic website template with appointment booking — React + Tailwind &lpar;NOVARA&rpar;](https://www.youtube.com/shorts/3lXs0ww3ed0)
+- [Real-estate CRM dashboard template — React + Tailwind &lpar;Porchlight&rpar;](https://www.youtube.com/shorts/F3YOQMYKSaE)<!-- YOUTUBE-VIDEO-LIST:END -->
 
 <hr>
 <h2 align="center">🔥 Languages & Frameworks & Tools & Abilities 🔥</h2>
